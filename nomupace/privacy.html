@@ -16,7 +16,7 @@
 <body>
 
 <h1>YoiKagen プライバシーポリシー</h1>
-<p class="muted">最終更新日：2026年11月29日 ／ 提供者：YoiKagen 開発者（taka.com0915@gmail.com）</p>
+<p class="muted">最終更新日：2026年12月11日 ／ 提供者：YoiKagen 開発者（taka.com0915@gmail.com）</p>
 
 <p>「YoiKagen」（以下「本アプリ」）は、飲んだお酒の記録から血中アルコール濃度（BAC）の目安を推定し、
 飲みすぎの前に注意を促すことを目的とした、Apple Watch / iPhone 向けアプリです。
@@ -31,14 +31,13 @@
 <p>以下の情報は、どれも許可をいただいた場合だけ、各機能のために使います。提供者がこれらにアクセスすることはできません。</p>
 <ul>
   <li><strong>飲酒の記録・体重・性別</strong>：BAC を推定するために使用します。これらは利用者の
-      <strong>端末内</strong>、および利用者自身の <strong>iCloud（プライベートな Key-Value ストア）</strong>にのみ保存され、
-      利用者のデバイス間の同期にのみ使われます。体重は、ヘルスケアに記録された体重を読み取って反映することがあります。</li>
+      <strong>端末内（iPhone と、ペアリングした Apple Watch）にのみ</strong>保存します。体重は、ヘルスケアに記録された体重を読み取って反映することがあります。</li>
   <li><strong>ヘルスケア（HealthKit）のデータ</strong>：
     <ul>
       <li>飲酒中の<strong>心拍数</strong>と<strong>安静時心拍数</strong>を、いつもより高い状態が続いたときにお知らせするために読み取ります。
           飲酒中の心拍数は、その場で判定と表示に使うだけで保存しません。</li>
       <li>翌朝の体調の目安（翌朝レポート）のために、<strong>睡眠中の心拍数・心拍変動・手首の皮膚温・呼吸数・睡眠の記録</strong>を読み取ります。
-          そこから計算した一晩ごとの値とスコアは、いつもの値と比べるために<strong>端末内にのみ</strong>保存し、iCloud には保存しません。</li>
+          そこから計算した一晩ごとの値とスコアは、いつもの値と比べるために<strong>端末内にのみ</strong>保存します。</li>
       <li>本アプリはヘルスケアにデータを書き込みません。HealthKit から得たデータを、広告・マーケティング・第三者への提供に用いることはありません。</li>
     </ul></li>
   <li><strong>カレンダー</strong>：飲み会の前のお知らせや、明日の予定に合わせた飲む量の目安のために、予定を読み取ります。
@@ -80,7 +79,8 @@
 <h2>5. データの削除</h2>
 <p>アプリ内の「リセット」で記録を消去できます。場所のメモと位置の履歴は、夜ごとにアプリ内で削除できます。
 アプリを削除すると端末内のデータは削除されます。ヘルスケア・カレンダー・位置情報の許可は、iOS の設定からいつでも取り消せます。
-iCloud 上のデータは、iOS の設定 &gt; Apple ID &gt; iCloud から管理・削除できます。</p>
+iPhone のバックアップ（iCloud バックアップなど）を使っている場合は、端末内のデータがそのバックアップに含まれることがあります。
+バックアップは、iOS の設定から利用者自身で管理・削除できます。</p>
 
 <h2>6. 医療・法的な免責</h2>
 <p>本アプリが表示する数値は<strong>あくまで目安</strong>です。実際の酔いは体質・食事・体調・服薬などで
@@ -93,7 +93,7 @@ iCloud 上のデータは、iOS の設定 &gt; Apple ID &gt; iCloud から管理
 <hr>
 
 <h1>YoiKagen Privacy Policy</h1>
-<p class="muted">Last updated: November 29, 2026 · Provider: YoiKagen developer (taka.com0915@gmail.com)</p>
+<p class="muted">Last updated: December 11, 2026 · Provider: YoiKagen developer (taka.com0915@gmail.com)</p>
 
 <p>YoiKagen estimates blood alcohol concentration (BAC) from the drinks you log and warns you before you
 drink too much, on Apple Watch and iPhone. The app is designed to protect your privacy.</p>
@@ -106,15 +106,15 @@ version (Google) may collect information (see section 4).</p>
 <h2>2. Information Handled On Your Device</h2>
 <p>Each item below is used only with your permission and only for the feature described. The developer cannot access any of it.</p>
 <ul>
-  <li><strong>Drink logs, weight, sex</strong>: used to estimate BAC. Stored only on your device and in your own
-      private iCloud (key-value store) to sync across your devices. Weight may be read from the weight recorded in Health.</li>
+  <li><strong>Drink logs, weight, sex</strong>: used to estimate BAC. Stored <strong>only on your devices</strong>
+      (your iPhone and paired Apple Watch). Weight may be read from the weight recorded in Health.</li>
   <li><strong>Health (HealthKit) data</strong>:
     <ul>
       <li><strong>Heart rate</strong> and <strong>resting heart rate</strong> are read while you drink to let you know when your heart rate
           stays higher than usual. Live heart rate is used on the spot for the check and the display, and is not stored.</li>
       <li>For the next-morning report, the app reads <strong>sleeping heart rate, heart rate variability, wrist temperature,
           respiratory rate, and sleep data</strong>. The nightly values and score calculated from them are stored
-          <strong>only on your device</strong> to compare with your usual values, and are never stored in iCloud.</li>
+          <strong>only on your device</strong> to compare with your usual values.</li>
       <li>The app does not write data to Health, and never uses Health data for advertising, marketing, or sharing with third parties.</li>
     </ul></li>
   <li><strong>Calendar</strong>: events are read to remind you before a drinking event and to suggest a pace that fits
@@ -156,8 +156,9 @@ no ads with Pro).</p>
 
 <h2>5. Deleting Your Data</h2>
 <p>Use “Reset” in the app to clear records. Place notes and location history can be deleted night by night in the app.
-Deleting the app removes on-device data. You can revoke Health, Calendar, and Location access at any time in iOS Settings. iCloud data can be
-managed from iOS Settings &gt; Apple ID &gt; iCloud.</p>
+Deleting the app removes on-device data. You can revoke Health, Calendar, and Location access at any time in iOS Settings.
+If you back up your iPhone (for example, with iCloud Backup), on-device data may be included in that backup, which you can
+manage or delete in iOS Settings.</p>
 
 <h2>6. Medical &amp; Legal Disclaimer</h2>
 <p>All figures shown are estimates only and must not be used for medical, diagnostic, or legal purposes.
